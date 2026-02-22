@@ -1,0 +1,15 @@
+tags:
+- debug
+- ours
+score_model:
+  watch: True
+  log: all
+  watch_freq: 100
+mlcv_model:
+  watch: True
+  log: all
+  watch_freq: 100
+date: now
+ckpt_freq: 200
+debug: False
+debug_mlcv: False

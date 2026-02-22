@@ -1,0 +1,5 @@
+defaults:
+- data: 2JOF-50k-cad-pos-ac
+- log: basic
+- model: input-score
+- sample: basic
